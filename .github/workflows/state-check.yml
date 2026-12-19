@@ -1,0 +1,74 @@
+# Throwaway verification CI (T-20261218-006). Dummy repository; see README.
+# State-only PRs get the state checks; code PRs must not touch state files; mixed PRs fail.
+name: state-check
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  state-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR head
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Fetch pinned workflow tools
+        uses: actions/checkout@v4
+        with:
+          repository: ponion-inc/claude-workflow-template
+          ref: 67631a4f9d96932b9e081612f1b9a3b12a026cac
+          token: ${{ secrets.TEMPLATE_READ_TOKEN }}
+          path: .tpl
+          sparse-checkout: .claude
+          persist-credentials: false
+      - name: Overlay tools (keep tracked settings.json and guard-mode.conf)
+        run: |
+          rsync -a --exclude settings.json --exclude guard-mode.conf .tpl/.claude/ .claude/
+          rm -rf .tpl
+          git status --porcelain --untracked-files=no
+      - name: Classify and check
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          set -u
+          git config user.name ci && git config user.email ci@example.invalid
+          is_state() {
+            case "$1" in
+              docs/workflow/tasks/*|docs/workflow/bugs.md|docs/workflow/audit-log.md|docs/workflow/audit-log/*|docs/workflow/backlog.md|docs/workflow/backlog-archive.md) return 0 ;;
+              *) return 1 ;;
+            esac
+          }
+          fail=0
+          note() { echo "::error::$*"; fail=1; }
+          mb=$(git merge-base "$BASE_SHA" "$HEAD_SHA")
+          echo "base=$BASE_SHA head=$HEAD_SHA merge-base=$mb"
+          files=$(git diff --name-only "$mb" "$HEAD_SHA")
+          echo "changed files:"; printf '  %s\n' $files
+          n_state=0; n_other=0
+          for f in $files; do if is_state "$f"; then n_state=$((n_state+1)); else n_other=$((n_other+1)); fi; done
+          if [ "$n_state" -eq 0 ]; then echo "code PR (no state files): state checks not applicable"; exit 0; fi
+          if [ "$n_other" -gt 0 ]; then note "mixed PR: state files and other files in one PR"; exit 1; fi
+          echo "state-only PR: running per-commit and final checks"
+          # per-commit: scope (non-merge: own diff, merge: files differing from every parent) + FSM rules
+          for c in $(git rev-list --reverse "$mb..$HEAD_SHA"); do
+            np=$(git rev-list --parents -n1 "$c" | awk '{print NF-1}')
+            if [ "$np" -gt 1 ]; then cf=$(git diff-tree --cc --name-only --no-commit-id "$c"); else cf=$(git diff-tree -r --name-only --no-commit-id "$c"); fi
+            for f in $cf; do is_state "$f" || note "commit $c touches out-of-scope file $f"; done
+            out=$(bash .claude/scripts/check-state-transition.sh --commit "$c" 2>&1); rc=$?
+            echo "$out" | sed "s/^/[fsm $c] /"
+            [ "$rc" -eq 0 ] || note "state-transition check failed on $c (exit $rc)"
+            if echo "$out" | grep -q -e '(warn)' -e '判定不能'; then note "state-transition check warned on $c (warn is failure here)"; fi
+          done
+          # final state: ids, state-file consistency, existing audit rows kept
+          bash .claude/scripts/check-ids.sh || note "check-ids failed"
+          bash .claude/scripts/compat-check.sh --state-files || note "compat-check --state-files failed"
+          git show "$mb:docs/workflow/audit-log.md" 2>/dev/null | grep '^| AL-' | sed 's/^| AL-[0-9-]* |//' | sort > /tmp/base-rows || true
+          grep '^| AL-' docs/workflow/audit-log.md | sed 's/^| AL-[0-9-]* |//' | sort > /tmp/head-rows || true
+          missing=$(comm -23 /tmp/base-rows /tmp/head-rows | wc -l | tr -d ' ')
+          [ "$missing" -eq 0 ] || note "audit-log: $missing existing row(s) removed or altered (ID renumbering is ignored)"
+          exit "$fail"
