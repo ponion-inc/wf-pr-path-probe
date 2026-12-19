@@ -1,0 +1,3 @@
+docs/workflow/audit-log.md merge=union
+docs/workflow/audit-log/*.md merge=union
+docs/workflow/backlog-archive.md merge=union
