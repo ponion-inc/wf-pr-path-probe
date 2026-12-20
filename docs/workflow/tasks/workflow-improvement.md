@@ -2,7 +2,7 @@
 
 > 関連ルール: `.claude/rules/task-rules.md`
 
-<!-- task-store-copy: generated-at=2026-12-20T06:15:41Z digest=sha256:3bbc6f7dd64f51f7b4098ef70854c87241b6f5683fb86e931174aff899c682d6 -->
+<!-- task-store-copy: generated-at=2026-12-20T06:17:43Z digest=sha256:3bbc6f7dd64f51f7b4098ef70854c87241b6f5683fb86e931174aff899c682d6 -->
 ### 未着手
 
 - [ ] last-push 承認 ON で 2 人目が足したダミー | id:T-20261220-005 | tags:workflow | priority:P3

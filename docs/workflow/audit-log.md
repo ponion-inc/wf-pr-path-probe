@@ -10,3 +10,5 @@
 | AL-20261220-004 | v2 | task-store-import | T-20261220-002 | 作業中 → 作業中 | src=external key=PLAYG-601 kind=content | 外部の台帳で人が変えた内容を写しへ取り込んだ（内容の変更） |
 | AL-20261220-005 | v2 | task-state-change | T-20261220-004 | `[ ]` → `[-]` | op=T-20261220-004-start-20261220T061451Z-1c0e | 着手（step-9 の clone B） |
 | AL-20261220-006 | v2 | task-state-change | T-20261220-003 | `[ ]` → `[-]` | op=T-20261220-003-start-20261220T061431Z-2a05 src=external kind=rebuilt | 着手（step-9 の clone A）（取り込みで組み立て直し） |
+| AL-20261220-005 | v2 | task-state-change | T-20261220-003 | `[ ]` → `[-]` | op=T-20261220-003-start-20261220T061431Z-2a05 | 着手（step-9 の clone A） |
+| AL-20261220-006 | v2 | task-state-change | T-20261220-004 | `[ ]` → `[-]` | op=T-20261220-004-start-20261220T061451Z-1c0e src=external kind=rebuilt | 着手（step-9 の clone B）（取り込みで組み立て直し） |
