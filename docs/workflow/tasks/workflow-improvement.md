@@ -2,11 +2,8 @@
 
 > 関連ルール: `.claude/rules/task-rules.md`
 
-<!-- task-store-copy: generated-at=2026-12-20T05:33:12Z digest=sha256:141621841f4fc407a9cdaf109e33bca81a12dda6dbea2aec6eeada2738b3512f -->
+<!-- task-store-copy: generated-at=2026-12-20T06:01:18Z digest=sha256:6fb962071f2b63659c7b9c458f8ff809ed2083cb018914a90c5bedf0eb266950 -->
 ### 未着手
-
-- [ ] 確認用のダミー | id:T-20261220-001 | tags:workflow | priority:P3
-  - 課題キー: PLAYG-600
 
 - [ ] 状態だけの PR のダミー | id:T-20261220-002 | tags:workflow | priority:P3
   - 課題キー: PLAYG-601
@@ -30,5 +27,8 @@
   - 課題キー: PLAYG-607
 
 ### 作業中
+
+- [-] 確認用のダミー | id:T-20261220-001 | tags:workflow | priority:P3
+  - 課題キー: PLAYG-600
 
 ### 完了

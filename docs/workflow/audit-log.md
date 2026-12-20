@@ -5,3 +5,4 @@
 | ID | 日時 | action | target | from → to | reason | diff |
 |---|---|---|---|---|---|---|
 | AL-20261220-001 | v2 | task-store-switch | (台帳) | markdown → jira | to=jira entries=8 | 台帳の置き場を jira へ切り替えた（外部の台帳と番号単位で照合し、写しを生成した） |
+| AL-20261220-002 | v2 | task-state-change | T-20261220-001 | `[ ]` → `[-]` | op=T-20261220-001-start-20261220T060043Z-9ab4 | 着手（step-7 の状態の公開の確認） |
