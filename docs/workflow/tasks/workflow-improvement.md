@@ -2,11 +2,8 @@
 
 > 関連ルール: `.claude/rules/task-rules.md`
 
-<!-- task-store-copy: generated-at=2026-12-20T06:17:43Z digest=sha256:3bbc6f7dd64f51f7b4098ef70854c87241b6f5683fb86e931174aff899c682d6 -->
+<!-- task-store-copy: generated-at=2026-12-20T06:19:29Z digest=sha256:3df57e27289c0af943c16b36a67fbb07f5fb0890f065a34dc1a9972865da9940 -->
 ### 未着手
-
-- [ ] last-push 承認 ON で 2 人目が足したダミー | id:T-20261220-005 | tags:workflow | priority:P3
-  - 課題キー: PLAYG-604
 
 - [ ] main を進めるためのダミー | id:T-20261220-006 | tags:workflow | priority:P3
   - 課題キー: PLAYG-605
@@ -32,5 +29,8 @@
 
 - [-] last-push 承認 ON の状態の PR（作者だけ） | id:T-20261220-004 | tags:workflow | priority:P3
   - 課題キー: PLAYG-603
+
+- [-] last-push 承認 ON で 2 人目が足したダミー | id:T-20261220-005 | tags:workflow | priority:P3
+  - 課題キー: PLAYG-604
 
 ### 完了
