@@ -21,7 +21,7 @@ jobs:
         with:
           repository: ponion-inc/claude-workflow-template
           ref: 67631a4f9d96932b9e081612f1b9a3b12a026cac
-          token: ${{ secrets.TEMPLATE_READ_TOKEN }}
+          ssh-key: ${{ secrets.TEMPLATE_DEPLOY_KEY }}
           path: .tpl
           sparse-checkout: .claude
           persist-credentials: false
