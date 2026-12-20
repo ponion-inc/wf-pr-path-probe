@@ -10,3 +10,4 @@
 - [auto-detected 2026-12-20] 必須の CI の発行元の確認用（無害な状態の PR）
 - step-7: main を進めるための 1 行（2 人目）
 - step-11: 設定なしの Y（backlog だけ）
+- step-11: 最新化を必須にした Y（backlog だけ）
