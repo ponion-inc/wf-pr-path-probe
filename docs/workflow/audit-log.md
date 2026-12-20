@@ -14,3 +14,4 @@
 | AL-20261220-008 | v2 | task-state-change | T-20261220-003 | `[ ]` → `[-]` | op=T-20261220-003-start-20261220T061431Z-2a05 src=external kind=rebuilt | 着手（step-9 の clone A）（取り込みで組み立て直し） |
 | AL-20261220-009 | v2 | task-state-change | T-20261220-005 | `[ ]` → `[-]` | op=T-20261220-005-start-20261220T061908Z-dcd2 | 着手（step-9 の PR 待ちの間の追加の記録） |
 | AL-20261220-010 | v2 | premise-review | T-20261220-003 | — | - | step-9 の監査ログだけの追記（clone a） |
+| AL-20261220-011 | v2 | premise-review | T-20261220-004 | — | - | step-9 の監査ログだけの追記（clone b） |
