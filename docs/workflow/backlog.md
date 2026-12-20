@@ -5,3 +5,5 @@
 ※ 処理済み項目の詳細は [backlog-archive.md](backlog-archive.md) を参照
 
 ### 未整理
+
+- [auto-detected 2026-12-20] 正常な状態の PR の対照（backlog に 1 行）
