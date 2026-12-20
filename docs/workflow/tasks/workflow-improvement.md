@@ -5,7 +5,7 @@
 <!-- task-store-copy: generated-at=2026-12-20T05:33:12Z digest=sha256:141621841f4fc407a9cdaf109e33bca81a12dda6dbea2aec6eeada2738b3512f -->
 ### 未着手
 
-- [ ] 確認用のダミー | id:T-20261220-001 | tags:workflow | priority:P3
+- [ ] 確認用のダミー（手で直した題名） | id:T-20261220-001 | tags:workflow | priority:P3
   - 課題キー: PLAYG-600
 
 - [ ] 状態だけの PR のダミー | id:T-20261220-002 | tags:workflow | priority:P3
