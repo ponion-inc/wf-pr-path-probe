@@ -67,7 +67,18 @@ jobs:
           done
           # final state: ids, state-file consistency, existing audit rows kept
           bash .claude/scripts/check-ids.sh || note "check-ids failed"
-          bash .claude/scripts/compat-check.sh --state-files || note "compat-check --state-files failed"
+          # --state-files with no paths checks nothing, so pass the changed state files that still exist.
+          sf=""; for f in $files; do [ -f "$f" ] && sf="$sf $f"; done
+          echo "state files for compat-check:$sf"
+          bash .claude/scripts/compat-check.sh --state-files $sf || note "compat-check --state-files failed"
+          # Copy digest (TASK-STORE-COPY-01): only when the ledger lives in Jira.
+          backend=$(bash .claude/scripts/get-task-store.sh --root "$PWD" 2>/dev/null) || backend="(unknown)"
+          echo "task_store.backend=$backend"
+          case "$backend" in
+            jira) bash .claude/scripts/task-store-copy.sh check || note "copy digest check failed (TASK-STORE-COPY-01)" ;;
+            markdown) : ;;
+            *) note "cannot determine task_store.backend" ;;
+          esac
           git show "$mb:docs/workflow/audit-log.md" 2>/dev/null | grep '^| AL-' | sed 's/^| AL-[0-9-]* |//' | sort > /tmp/base-rows || true
           grep '^| AL-' docs/workflow/audit-log.md | sed 's/^| AL-[0-9-]* |//' | sort > /tmp/head-rows || true
           missing=$(comm -23 /tmp/base-rows /tmp/head-rows | wc -l | tr -d ' ')
