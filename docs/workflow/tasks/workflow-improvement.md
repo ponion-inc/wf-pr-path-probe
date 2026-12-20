@@ -2,14 +2,11 @@
 
 > 関連ルール: `.claude/rules/task-rules.md`
 
-<!-- task-store-copy: generated-at=2026-12-20T06:09:46Z digest=sha256:3a4bc854b63fe703f62d59a8557f8acdc596881baa3229aca852daef913f46a8 -->
+<!-- task-store-copy: generated-at=2026-12-20T06:15:09Z digest=sha256:bcf0b779de7bed82ed319e3b9f2d3f2ad4139db0369b18b294e4a55160d01a42 -->
 ### 未着手
 
 - [ ] 2 人目が足したダミー | id:T-20261220-003 | tags:workflow | priority:P3
   - 課題キー: PLAYG-602
-
-- [ ] last-push 承認 ON の状態の PR（作者だけ） | id:T-20261220-004 | tags:workflow | priority:P3
-  - 課題キー: PLAYG-603
 
 - [ ] last-push 承認 ON で 2 人目が足したダミー | id:T-20261220-005 | tags:workflow | priority:P3
   - 課題キー: PLAYG-604
@@ -32,5 +29,8 @@
   - 課題キー: PLAYG-601
   - 完了条件: - step-8 の確認用のコードが src/step8.txt にある
   - 出所: - step-8 の検証（試験リポジトリ）
+
+- [-] last-push 承認 ON の状態の PR（作者だけ） | id:T-20261220-004 | tags:workflow | priority:P3
+  - 課題キー: PLAYG-603
 
 ### 完了
