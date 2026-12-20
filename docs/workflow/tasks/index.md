@@ -7,6 +7,8 @@
 
 ## アクティブ（編集対象）
 
+<!-- GENERATED: 件数列は状態遷移と再生成コマンド（workflow-state.sh reindex）が tasks/*.md から再生成する。手で書き換えない -->
+
 | ファイル | フェーズ | 未着手 | 作業中 | 完了 |
 |---|---|---|---|---|
-| [`docs/workflow/tasks/workflow-improvement.md`](workflow-improvement.md) | 開発ワークフロー改善（横断） | 2 | 0 | 0 |
+| [`docs/workflow/tasks/workflow-improvement.md`](workflow-improvement.md) | 開発ワークフロー改善（横断） | 8 | 0 | 0 |

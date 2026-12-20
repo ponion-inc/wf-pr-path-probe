@@ -1,5 +1,16 @@
 {
   "task_store": {
-    "backend": "markdown"
+    "backend": "jira",
+    "jira": {
+      "project": "PLAYG",
+      "status_ids": {
+        "todo": "10000",
+        "in_progress": "10001",
+        "done": "10002"
+      }
+    }
+  },
+  "ledger_sync": {
+    "reserve_ids": false
   }
 }
