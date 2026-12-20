@@ -35,7 +35,8 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha || github.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
-          set -u
+          # The default shell is bash -e; turn -e off so every check runs and prints its reason.
+          set +e -u
           git config user.name ci && git config user.email ci@example.invalid
           is_state() {
             case "$1" in
