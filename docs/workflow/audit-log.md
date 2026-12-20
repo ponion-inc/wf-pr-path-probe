@@ -6,3 +6,5 @@
 |---|---|---|---|---|---|---|
 | AL-20261220-001 | v2 | task-store-switch | (台帳) | markdown → jira | to=jira entries=8 | 台帳の置き場を jira へ切り替えた（外部の台帳と番号単位で照合し、写しを生成した） |
 | AL-20261220-002 | v2 | task-state-change | T-20261220-001 | `[ ]` → `[-]` | op=T-20261220-001-start-20261220T060043Z-9ab4 | 着手（step-7 の状態の公開の確認） |
+| AL-20261220-003 | v2 | task-state-change | T-20261220-002 | `[ ]` → `[-]` | op=T-20261220-002-start-20261220T060644Z-5ffc | 着手（step-8 の作業ブランチの分岐の確認） |
+| AL-20261220-004 | v2 | task-store-import | T-20261220-002 | 作業中 → 作業中 | src=external key=PLAYG-601 kind=content | 外部の台帳で人が変えた内容を写しへ取り込んだ（内容の変更） |
