@@ -11,4 +11,4 @@
 
 | ファイル | フェーズ | 未着手 | 作業中 | 完了 |
 |---|---|---|---|---|
-| [`docs/workflow/tasks/workflow-improvement.md`](workflow-improvement.md) | 開発ワークフロー改善（横断） | 6 | 2 | 0 |
+| [`docs/workflow/tasks/workflow-improvement.md`](workflow-improvement.md) | 開発ワークフロー改善（横断） | 5 | 3 | 0 |
