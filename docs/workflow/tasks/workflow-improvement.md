@@ -2,7 +2,7 @@
 
 > 関連ルール: `.claude/rules/task-rules.md`
 
-<!-- task-store-copy: generated-at=2026-12-20T06:19:29Z digest=sha256:3df57e27289c0af943c16b36a67fbb07f5fb0890f065a34dc1a9972865da9940 -->
+<!-- task-store-copy: generated-at=2026-12-20T06:26:38Z digest=sha256:51c1d7aa15434de4323c93b0057d86b60ed3aaa7e22db619d04bea8c1acfa9ad -->
 ### 未着手
 
 - [ ] main を進めるためのダミー | id:T-20261220-006 | tags:workflow | priority:P3
@@ -19,11 +19,6 @@
 - [-] 確認用のダミー | id:T-20261220-001 | tags:workflow | priority:P3
   - 課題キー: PLAYG-600
 
-- [-] 状態だけの PR のダミー | id:T-20261220-002 | tags:workflow | priority:P3
-  - 課題キー: PLAYG-601
-  - 完了条件: - step-8 の確認用のコードが src/step8.txt にある
-  - 出所: - step-8 の検証（試験リポジトリ）
-
 - [-] 2 人目が足したダミー | id:T-20261220-003 | tags:workflow | priority:P3
   - 課題キー: PLAYG-602
 
@@ -34,3 +29,9 @@
   - 課題キー: PLAYG-604
 
 ### 完了
+
+- [x] 状態だけの PR のダミー | id:T-20261220-002 | tags:workflow | priority:P3
+  - 課題キー: PLAYG-601
+  - 完了条件: - step-8 の確認用のコードが src/step8.txt にある
+  - 出所: - step-8 の検証（試験リポジトリ）
+  - 完了記録: PR #23（merge 210f744）で src/step8.txt を追加。引き継いだ clone probe-b で完了処理
