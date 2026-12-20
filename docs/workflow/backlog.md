@@ -5,3 +5,5 @@
 ※ 処理済み項目の詳細は [backlog-archive.md](backlog-archive.md) を参照
 
 ### 未整理
+
+- [auto-detected 2026-12-20] 範囲の外のファイルを途中のコミットで触る誤操作の確認用
