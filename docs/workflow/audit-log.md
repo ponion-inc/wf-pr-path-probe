@@ -15,3 +15,4 @@
 | AL-20261220-009 | v2 | task-state-change | T-20261220-005 | `[ ]` → `[-]` | op=T-20261220-005-start-20261220T061908Z-dcd2 | 着手（step-9 の PR 待ちの間の追加の記録） |
 | AL-20261220-010 | v2 | premise-review | T-20261220-003 | — | - | step-9 の監査ログだけの追記（clone a） |
 | AL-20261220-011 | v2 | premise-review | T-20261220-004 | — | - | step-9 の監査ログだけの追記（clone b） |
+| AL-20261220-012 | v2 | task-state-change | T-20261220-002 | `[-]` → `[x]` | sha=210f7448296e rev=0 op=T-20261220-002-complete-20261220T062549Z-d3eb src=external kind=rebuilt | 完了（step-10 の引き継いだ clone）。証跡 override の理由: 記録の所在が別（差分レビューは元の clone probe-a）。証跡検証 override（--override-evidence、欠落: レビュー実行の記録（session ledger に対象 ID の review イベントなし））（取り込みで組み立て直し） |
