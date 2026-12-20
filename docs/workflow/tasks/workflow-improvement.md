@@ -2,7 +2,7 @@
 
 > 関連ルール: `.claude/rules/task-rules.md`
 
-<!-- task-store-copy: generated-at=2026-12-20T06:07:00Z digest=sha256:9f1c14df7947500fad538d8f49a624dfb9152f7f71a01e6c9d81aae3af86c3ba -->
+<!-- task-store-copy: generated-at=2026-12-20T06:09:46Z digest=sha256:3a4bc854b63fe703f62d59a8557f8acdc596881baa3229aca852daef913f46a8 -->
 ### 未着手
 
 - [ ] 2 人目が足したダミー | id:T-20261220-003 | tags:workflow | priority:P3
@@ -30,5 +30,7 @@
 
 - [-] 状態だけの PR のダミー | id:T-20261220-002 | tags:workflow | priority:P3
   - 課題キー: PLAYG-601
+  - 完了条件: - step-8 の確認用のコードが src/step8.txt にある
+  - 出所: - step-8 の検証（試験リポジトリ）
 
 ### 完了
