@@ -1,2 +1,1 @@
 dummy application code v1
-touched by a state-only PR's intermediate commit
