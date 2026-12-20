@@ -18,3 +18,4 @@
 | AL-20261220-012 | v2 | task-state-change | T-20261220-002 | `[-]` → `[x]` | sha=210f7448296e rev=0 op=T-20261220-002-complete-20261220T062549Z-d3eb src=external kind=rebuilt | 完了（step-10 の引き継いだ clone）。証跡 override の理由: 記録の所在が別（差分レビューは元の clone probe-a）。証跡検証 override（--override-evidence、欠落: レビュー実行の記録（session ledger に対象 ID の review イベントなし））（取り込みで組み立て直し） |
 | AL-20261220-013 | v2 | premise-review | T-20261220-003 | — | - | step-11 の X（設定なし） |
 | AL-20261220-014 | v2 | premise-review | T-20261220-003 | — | - | step-11 の X（最新化を必須） |
+| AL-20261220-015 | v2 | premise-review | T-20261220-004 | — | - | step-11 の衝突の組（clone b） |
