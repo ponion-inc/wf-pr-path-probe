@@ -4,3 +4,4 @@ pushed by second account
 author push after approval
 approver pushes after own approval
 evil line hidden in merge commit
+dummy
