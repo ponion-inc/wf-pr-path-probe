@@ -12,3 +12,4 @@
 - step-11: 設定なしの Y（backlog だけ）
 - step-11: 最新化を必須にした Y（backlog だけ）
 - dummy line for a mixed PR
+- dummy line 2 for a mixed PR
